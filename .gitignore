@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.next/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+out/
+
+# Debug files
+*.tsbuildinfo
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+.AppleDouble
